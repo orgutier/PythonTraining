@@ -32,8 +32,13 @@ sudo apt install -y python3-picamera2 python3-opencv opencv-data python3-request
 
 ## 3. Bot token
 
-The token is already set in `BOT_TOKEN` at the top of `face_bot.py`. To change
-it, run `nano ~/pi_camera_bot/face_bot.py`.
+Put your token in `BOT_TOKEN = ""` at the top of `face_bot.py`:
+
+```bash
+nano ~/pi_camera_bot/face_bot.py
+```
+
+Save with Ctrl+O, Enter, and exit with Ctrl+X.
 
 ## 4. Test it by hand first
 
