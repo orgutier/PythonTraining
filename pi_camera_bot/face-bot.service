@@ -1,0 +1,15 @@
+[Unit]
+Description=Telegram face-alert camera bot
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User=PI_USER
+WorkingDirectory=/home/PI_USER/pi_camera_bot
+ExecStart=/usr/bin/python3 -u /home/PI_USER/pi_camera_bot/face_bot.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
